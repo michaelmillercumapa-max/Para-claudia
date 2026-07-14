@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Claudia ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0d0d0d;
+font-family:Poppins,sans-serif;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+h1{
+font-family:Cinzel;
+font-size:52px;
+color:#d4af37;
+margin-bottom:20px;
+}
+
+.sub{
+font-size:24px;
+opacity:.9;
+animation:fade 3s infinite alternate;
+}
+
+@keyframes fade{
+from{opacity:.3;}
+to{opacity:1;}
+}
+
+.contenido{
+max-width:850px;
+margin:auto;
+padding:40px 25px;
+}
+
+.carta{
+font-size:22px;
+line-height:1.8;
+text-align:center;
+}
+
+.galeria{
+margin-top:60px;
+display:flex;
+flex-direction:column;
+gap:35px;
+}
+
+.galeria img{
+width:100%;
+border-radius:18px;
+box-shadow:0 0 25px rgba(212,175,55,.35);
+transition:.5s;
+}
+
+.galeria img:hover{
+transform:scale(1.02);
+}
+
+.boton{
+display:inline-block;
+margin-top:60px;
+padding:16px 35px;
+background:#d4af37;
+color:black;
+text-decoration:none;
+font-size:20px;
+border-radius:40px;
+font-weight:bold;
+transition:.4s;
+}
+
+.boton:hover{
+transform:scale(1.05);
+}
+
+footer{
+margin-top:80px;
+padding:40px;
+text-align:center;
+font-style:italic;
+color:#ddd;
+}
+
+.corazon{
+position:fixed;
+color:#d4af37;
+font-size:18px;
+animation:caer linear infinite;
+}
+
+@keyframes caer{
+from{
+transform:translateY(-100px);
+}
+to{
+transform:translateY(110vh);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Para Claudia</h1>
+
+<div class="sub">
+Algunos recuerdos permanecen para siempre...
+</div>
+
+</header>
+
+<div class="contenido">
+
+<div class="carta">
+
+<p>
+
+Gracias por todos los momentos maravillosos que pasé contigo.
+
+<br><br>
+
+Solo puedo estar agradecido por todo, por cada detalle y también por todo lo que hice con amor para verte contenta.
+
+<br><br>
+
+Solo quiero que te vaya súper bien en todo.
+
+<br><br>
+
+Te mando un beso y un abrazo.
+
+<br><br>
+
+Aunque hoy duela, te quiero.
+
+<br><br>
+
+❤️
+
+<br><br>
+
+Con cariño,
+
+<br>
+
+Michael.
+
+</p>
+
+</div>
+
+<div class="galeria">
+
+<img src="foto1.jpg">
+
+<img src="foto2.jpg">
+
+<img src="foto3.jpg">
+
+<img src="foto4.jpg">
+
+</div>
+
+<div style="text-align:center;">
+
+<a class="boton"
+href="https://www.youtube.com/results?search_query=Perfect+Ed+Sheeran"
+target="_blank">
+
+🎵 Escuchar Perfect - Ed Sheeran
+
+</a>
+
+</div>
+
+<footer>
+
+"Gracias por formar parte de una etapa muy importante de mi vida.
+Siempre recordaré estos momentos con cariño."
+
+</footer>
+
+</div>
+
+<script>
+
+for(let i=0;i<35;i++){
+
+let c=document.createElement("div");
+
+c.className="corazon";
+
+c.innerHTML="♥";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.animationDuration=(5+Math.random()*6)+"s";
+
+c.style.opacity=Math.random();
+
+document.body.appendChild(c);
+
+}
+
+</script>
+
+</body>
+</html>
